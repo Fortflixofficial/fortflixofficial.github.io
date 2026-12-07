@@ -5,7 +5,7 @@ DATA=ROOT+'/data'; BASE='https://fortflixofficial.github.io'
 REPO='Fortflixofficial/fortflix-io-downloads'
 REL='https://github.com/'+REPO+'/releases'
 NY=ZoneInfo('America/New_York')
-TODAY=datetime.datetime.now(NY).date()
+TODAY=datetime.date.fromisoformat(os.environ['FF_TODAY']) if os.environ.get('FF_TODAY') else datetime.datetime.now(NY).date()
 def jload(p,d=None):
     try: return json.load(open(p))
     except Exception: return d
