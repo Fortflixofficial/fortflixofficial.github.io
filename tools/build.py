@@ -80,7 +80,7 @@ if os.environ.get('FF_IMAGES')=='1' and os.path.exists('picks.txt'):
     im=Image.open([f for n,f in picks if n=='hero-planet'][0]).convert('RGB')
     W,H=im.size; th=round(W*630/1200); top=max(0,(H-th)//2)
     im.crop((0,top,W,top+th)).resize((1200,630),Image.LANCZOS).save(f'{ROOT}/img/og.jpg',quality=82)
-    B='/workspace/fortflix-brand/'
+    B='/workspace/fortflix-brand-v1958/' if os.path.exists('/workspace/fortflix-brand-v1958/icon-512-store.png') else '/workspace/fortflix-brand/'  # v19.58 new app logo (t650u)
     Image.open(B+'icon-512-store.png').convert('RGBA').resize((192,192),Image.LANCZOS).save(f'{ROOT}/img/logo.webp','WEBP',quality=85)
     shutil.copy(B+'web/favicon.ico',ROOT+'/favicon.ico'); shutil.copy(B+'web/icon-180.png',ROOT+'/img/icon-180.png'); shutil.copy(B+'web/icon-512.png',ROOT+'/img/icon-512.png')
     Image.open(B+'feature-graphic-1024x500.png').convert('RGB').save(f'{ROOT}/img/banner.webp','WEBP',quality=80)
