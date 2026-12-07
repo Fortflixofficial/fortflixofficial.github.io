@@ -1,0 +1,31 @@
+name: Update site
+on:
+  schedule:
+    - cron: '7 * * * *'      # hourly: new releases, season changes, daily code rollover
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['codes.json', 'data/site-data.json', 'tools/**']
+permissions:
+  contents: write
+concurrency:
+  group: update-site
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild pages from releases, season and codes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TZ: America/New_York
+        run: python3 tools/build.py
+      - name: Commit if changed
+        run: |
+          git config user.name "FortFlix.io site bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Auto-update site ($(date +'%Y-%m-%d %H:%M %Z'))"
+          git push

@@ -1,0 +1,12 @@
+{
+ "note": "Edit seasons here (from the game's src/js/23b_seasons.js calendar). A 'season: <n> <Name>' line in a release body overrides the current one.",
+ "seasons": [
+  {"n":1,"name":"Season 1","sub":"Frostfall","start":"2026-12-01","pal":["#0e2a4f","#3fa9ff","#b65cff","#e8f6ff"],
+   "blurb":"Winter is here. The Frostfall event runs through Dec 31, the Northbound set is in the shop, and Planet Varuun is open in Arsenal."},
+  {"n":2,"name":"Season 2","sub":"First Contact","start":"2027-01-01","pal":["#2a1a5e","#9fd47a","#c77dff","#3dfcff"],"blurb":"A new signal reaches the island. Season 2 begins."},
+  {"n":3,"name":"Season 3","sub":"Agent Secrets","start":"2027-02-01","pal":["#1a1a1f","#d4a017","#b4232c","#c0c4cc"],"blurb":"Codes, keycards and courier runs. Season 3 begins."},
+  {"n":4,"name":"Season 4","sub":"Treasure Hunt","start":"2027-03-01","pal":["#8e1d1d","#c9a227","#1a2a55","#9aa3ae"],"blurb":"Galleons, maps and gold. Season 4 begins."},
+  {"n":5,"name":"Season 5","sub":"Fire & Ice","start":"2027-04-01","pal":["#ff6a1a","#ff6a1a","#3dfcff","#e6f4ff"],"blurb":"Magma meets glacier. Season 5 begins."},
+  {"n":6,"name":"Season 6","sub":"The Withering","start":"2027-05-01","pal":["#5b2a86","#c77dff","#f0c14a","#8a8f98"],"blurb":"Something is spreading. Season 6 begins."}
+ ]
+}

@@ -1,0 +1,819 @@
+{
+"source": "v1957/CODES_SCHEDULE.json",
+"count": 116,
+"codes": [
+{
+"g": "Chest Treasure Boosts",
+"r": "5x Chest Treasure chance · next match (30% per chest for a bonus gold weapon)",
+"live": "2026-12-07",
+"until": "2026-12-08",
+"x": "BQ4PYmJlfmVoHAAYcg=="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2026-12-07",
+"until": "2026-12-08",
+"x": "HhYNYn5/fWJoYx8VBgQ="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2026-12-07",
+"until": "2026-12-08",
+"x": "BAQNYnV8fWEABABo"
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2026-12-07",
+"until": "2026-12-08",
+"x": "HhYdYmBxYn9pHAcYZg=="
+},
+{
+"g": "XP Boosts",
+"r": "10x XP · next Battle Royale match",
+"live": "2026-12-08",
+"until": "2026-12-09",
+"x": "HhYRYnB8c2xoHAsecQ=="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Extra Loot · next match (+1 bonus item from every chest)",
+"live": "2026-12-08",
+"until": "2026-12-09",
+"x": "ChIRYnNjZmRiHAAbag=="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "3x Chest Treasure chance · next match (18% per chest for a bonus gold weapon)",
+"live": "2026-12-08",
+"until": "2026-12-09",
+"x": "BQ4dYnZifWYAAwUV"
+},
+{
+"g": "Battle Bucks",
+"r": "250 Battle Bucks",
+"live": "2026-12-08",
+"until": "2026-12-09",
+"x": "BA0aYnN9YnNpHAoYZQ=="
+},
+{
+"g": "Battle Bucks",
+"r": "750 Battle Bucks",
+"live": "2026-12-09",
+"until": "2026-12-10",
+"x": "BA0aYmFkc3VmHAsUYw=="
+},
+{
+"g": "Wraps",
+"r": "Prism Static Wrap (wrap)",
+"live": "2026-12-09",
+"until": "2026-12-10",
+"x": "ERQZYmJ/ZXN/HAEecg=="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Combo · 2x XP + Extra Loot · next match",
+"live": "2026-12-09",
+"until": "2026-12-10",
+"x": "BQsLYmR/YGJoaR8YCGA="
+},
+{
+"g": "Vouchers",
+"r": "2 Vouchers",
+"live": "2026-12-09",
+"until": "2026-12-10",
+"x": "EAUBYmF8e3JoHAMdYw=="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Triple Battle Bucks · next match bonus paid x3",
+"live": "2026-12-10",
+"until": "2026-12-11",
+"x": "BAQdYnB/fWV5HAEYdg=="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2026-12-10",
+"until": "2026-12-11",
+"x": "HhYNYmB/cX1oZR8cAnQ="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2026-12-10",
+"until": "2026-12-11",
+"x": "BAQNYmB5dGIAAwEU"
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2026-12-10",
+"until": "2026-12-11",
+"x": "HhYdYmFgc2RmHAQdeg=="
+},
+{
+"g": "Vouchers",
+"r": "4 Vouchers",
+"live": "2026-12-11",
+"until": "2026-12-12",
+"x": "EAUBYn5lfHcABAtr"
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Extra Loot · next match (+1 bonus item from every chest)",
+"live": "2026-12-11",
+"until": "2026-12-12",
+"x": "ChIRYmBxf2YABAAb"
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "3x Chest Treasure chance · next match (18% per chest for a bonus gold weapon)",
+"live": "2026-12-11",
+"until": "2026-12-12",
+"x": "BQ4dYnF/f3N5HAYZBQ=="
+},
+{
+"g": "Battle Bucks",
+"r": "300 Battle Bucks",
+"live": "2026-12-11",
+"until": "2026-12-12",
+"x": "BA0aYmFkfWRgHAUYZA=="
+},
+{
+"g": "Rainbow Raider Set",
+"r": "Rainbow Revenge pickaxe (Rainbow Raider set, code-only)",
+"live": "2026-12-12",
+"until": "2026-12-13",
+"x": "FAcAAXB/ZRt/dGRof3UDa30="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "5x Chest Treasure chance · next match (30% per chest for a bonus gold weapon)",
+"live": "2026-12-12",
+"until": "2026-12-13",
+"x": "BQ4PYnB/fmIABQph"
+},
+{
+"g": "XP Boosts",
+"r": "10x XP · next Battle Royale match",
+"live": "2026-12-12",
+"until": "2026-12-13",
+"x": "HhYRYmB1fnlsdR8bAXE="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Combo · 2x XP + Extra Loot · next match",
+"live": "2026-12-12",
+"until": "2026-12-13",
+"x": "BQsLYn5/fWJoYx8eAnw="
+},
+{
+"g": "Battle Bucks",
+"r": "750 Battle Bucks",
+"live": "2026-12-13",
+"until": "2026-12-14",
+"x": "BA0aYmRxZ3p5HAAYaA=="
+},
+{
+"g": "Vouchers",
+"r": "2 Vouchers",
+"live": "2026-12-13",
+"until": "2026-12-14",
+"x": "EAUBYmF/fnd/HAsfdg=="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2026-12-13",
+"until": "2026-12-14",
+"x": "HhYNYnZifWYAAAZ0"
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2026-12-13",
+"until": "2026-12-14",
+"x": "BAQNYn5lcX10HAEVAg=="
+},
+{
+"g": "Wraps",
+"r": "Nebula Drift Wrap (wrap)",
+"live": "2026-12-14",
+"until": "2026-12-15",
+"x": "ERQZYn5/fWJoYx8eBgw="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Triple Battle Bucks · next match bonus paid x3",
+"live": "2026-12-14",
+"until": "2026-12-15",
+"x": "BAQdYmJlfmVoHAsacg=="
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2026-12-14",
+"until": "2026-12-15",
+"x": "HhYdYmFkfWRgHAcbeg=="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Extra Loot · next match (+1 bonus item from every chest)",
+"live": "2026-12-14",
+"until": "2026-12-15",
+"x": "ChIRYnB/fGN+HAoacA=="
+},
+{
+"g": "Vouchers",
+"r": "5 Vouchers",
+"live": "2026-12-15",
+"until": "2026-12-16",
+"x": "EAUBYn51dXNjdR8YCHg="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "3x Chest Treasure chance · next match (18% per chest for a bonus gold weapon)",
+"live": "2026-12-15",
+"until": "2026-12-16",
+"x": "BQ4dYnV/fnJofx8bCW8="
+},
+{
+"g": "Battle Bucks",
+"r": "400 Battle Bucks",
+"live": "2026-12-15",
+"until": "2026-12-16",
+"x": "BA0aYnB/fWV5HAQUBw=="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Combo · 2x XP + Extra Loot · next match",
+"live": "2026-12-15",
+"until": "2026-12-16",
+"x": "BQsLYnB/fGN+HAQYfA=="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "5x Chest Treasure chance · next match (30% per chest for a bonus gold weapon)",
+"live": "2026-12-16",
+"until": "2026-12-17",
+"x": "BQ4PYndzenkABgFp"
+},
+{
+"g": "Vouchers",
+"r": "3 Vouchers",
+"live": "2026-12-16",
+"until": "2026-12-17",
+"x": "EAUBYn51dXNjdR8UBQI="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2026-12-16",
+"until": "2026-12-17",
+"x": "HhYNYnhxcX19fmYAAgB+"
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2026-12-16",
+"until": "2026-12-17",
+"x": "BAQNYnB8c2xoHAcZcg=="
+},
+{
+"g": "XP Boosts",
+"r": "10x XP · next Battle Royale match",
+"live": "2026-12-17",
+"until": "2026-12-18",
+"x": "HhYRYn1icH95HAYffw=="
+},
+{
+"g": "Battle Bucks",
+"r": "800 Battle Bucks",
+"live": "2026-12-17",
+"until": "2026-12-18",
+"x": "BA0aYnB/fmIAAAtm"
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2026-12-17",
+"until": "2026-12-18",
+"x": "HhYdYnpxZHluHAoaBQ=="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Extra Loot · next match (+1 bonus item from every chest)",
+"live": "2026-12-17",
+"until": "2026-12-18",
+"x": "ChIRYmZ5ZndjHAsfdA=="
+},
+{
+"g": "Wraps",
+"r": "Volt Ripple Wrap (wrap)",
+"live": "2026-12-18",
+"until": "2026-12-19",
+"x": "ERQZYmZ5ZndjHAYeCQ=="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "3x Chest Treasure chance · next match (18% per chest for a bonus gold weapon)",
+"live": "2026-12-18",
+"until": "2026-12-19",
+"x": "BQ4dYnRlYX9ifx8eCH0="
+},
+{
+"g": "Battle Bucks",
+"r": "500 Battle Bucks",
+"live": "2026-12-18",
+"until": "2026-12-19",
+"x": "BA0aYn9xa35ofB8UBmI="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Combo · 2x XP + Extra Loot · next match",
+"live": "2026-12-18",
+"until": "2026-12-19",
+"x": "BQsLYn91dXcACAt6"
+},
+{
+"g": "Rainbow Raider Set",
+"r": "Rainbow Glider (Rainbow Raider set, code-only)",
+"live": "2026-12-19",
+"until": "2026-12-20",
+"x": "FAcAAXB/ZRtqfXtpdGtrcQ=="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Triple Battle Bucks · next match bonus paid x3",
+"live": "2026-12-19",
+"until": "2026-12-20",
+"x": "BAQdYmZ/ZXN/HAEfaQ=="
+},
+{
+"g": "Vouchers",
+"r": "3 Vouchers",
+"live": "2026-12-19",
+"until": "2026-12-20",
+"x": "EAUBYnVxfnd1aB8YBXM="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2026-12-19",
+"until": "2026-12-20",
+"x": "HhYNYmR5cWJiY2sAAg4O"
+},
+{
+"g": "Vouchers",
+"r": "5 Vouchers",
+"live": "2026-12-20",
+"until": "2026-12-21",
+"x": "EAUBYnRifWV5HAMacw=="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "5x Chest Treasure chance · next match (30% per chest for a bonus gold weapon)",
+"live": "2026-12-20",
+"until": "2026-12-21",
+"x": "BQ4PYn5/fWJoYx8aBH0="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2026-12-20",
+"until": "2026-12-21",
+"x": "BAQNYnB/fGN+HAEVfA=="
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2026-12-20",
+"until": "2026-12-21",
+"x": "HhYdYmJ/ZXN/HAEceQ=="
+},
+{
+"g": "XP Boosts",
+"r": "10x XP · next Battle Royale match",
+"live": "2026-12-21",
+"until": "2026-12-22",
+"x": "HhYRYnVxfnd1aB8UAgY="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Extra Loot · next match (+1 bonus item from every chest)",
+"live": "2026-12-21",
+"until": "2026-12-22",
+"x": "ChIRYn5xYXN/HAcbBg=="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "3x Chest Treasure chance · next match (18% per chest for a bonus gold weapon)",
+"live": "2026-12-21",
+"until": "2026-12-22",
+"x": "BQ4dYmZ4Z3hpdGAAAAV0"
+},
+{
+"g": "Battle Bucks",
+"r": "500 Battle Bucks",
+"live": "2026-12-21",
+"until": "2026-12-22",
+"x": "BA0aYnpxZHluHAYdBQ=="
+},
+{
+"g": "Battle Bucks",
+"r": "1,000 Battle Bucks",
+"live": "2026-12-22",
+"until": "2026-12-23",
+"x": "BA0aYnh1ZhsVCQQ="
+},
+{
+"g": "Wraps",
+"r": "Ember Glass Wrap (wrap)",
+"live": "2026-12-22",
+"until": "2026-12-23",
+"x": "ERQZYnVxfnd1aB8bCmY="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Combo · 2x XP + Extra Loot · next match",
+"live": "2026-12-22",
+"until": "2026-12-23",
+"x": "BQsLYn1icH95HAYfBg=="
+},
+{
+"g": "Vouchers",
+"r": "3 Vouchers",
+"live": "2026-12-22",
+"until": "2026-12-23",
+"x": "EAUBYnF/f3RiHAMYBw=="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Triple Battle Bucks · next match bonus paid x3",
+"live": "2026-12-23",
+"until": "2026-12-24",
+"x": "BAQdYnF/f3N5HAQfeg=="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2026-12-23",
+"until": "2026-12-24",
+"x": "HhYNYnhxcX19fmYAAQty"
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2026-12-23",
+"until": "2026-12-24",
+"x": "BAQNYmR5YnN/HAYUZg=="
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2026-12-23",
+"until": "2026-12-24",
+"x": "HhYdYmZ4Z3hpdGAACwIE"
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "5x Chest Treasure chance · next match (30% per chest for a bonus gold weapon)",
+"live": "2026-12-24",
+"until": "2026-12-25",
+"x": "BQ4PYnh1ZhseB3k="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Extra Loot · next match (+1 bonus item from every chest)",
+"live": "2026-12-24",
+"until": "2026-12-25",
+"x": "ChIRYmR/fmIABQcU"
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "3x Chest Treasure chance · next match (18% per chest for a bonus gold weapon)",
+"live": "2026-12-24",
+"until": "2026-12-25",
+"x": "BQ4dYnF/f3RiHAEUYg=="
+},
+{
+"g": "Battle Bucks",
+"r": "600 Battle Bucks",
+"live": "2026-12-24",
+"until": "2026-12-25",
+"x": "BA0aYnFifWFjHAcZeg=="
+},
+{
+"g": "XP Boosts",
+"r": "10x XP · next Battle Royale match",
+"live": "2026-12-25",
+"until": "2026-12-26",
+"x": "HhYRYnFiZ2VlHAUYZQ=="
+},
+{
+"g": "Battle Bucks",
+"r": "1,000 Battle Bucks",
+"live": "2026-12-25",
+"until": "2026-12-26",
+"x": "BA0aYnR8Z24ABABm"
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Combo · 2x XP + Extra Loot · next match",
+"live": "2026-12-25",
+"until": "2026-12-26",
+"x": "BQsLYmF/fnd/HAAfBw=="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2026-12-25",
+"until": "2026-12-26",
+"x": "HhYNYmF/fH9uHAYfAQ=="
+},
+{
+"g": "Wraps",
+"r": "Prism Static Wrap (wrap)",
+"live": "2026-12-26",
+"until": "2026-12-27",
+"x": "ERQZYnB8c2xoHAAcfg=="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2026-12-26",
+"until": "2026-12-27",
+"x": "BAQNYnF4c2RqdHYAAw8M"
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2026-12-26",
+"until": "2026-12-27",
+"x": "HhYdYnh1ZhseCAA="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Extra Loot · next match (+1 bonus item from every chest)",
+"live": "2026-12-26",
+"until": "2026-12-27",
+"x": "ChIRYmR5YnN/HAcVZg=="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Triple Battle Bucks · next match bonus paid x3",
+"live": "2026-12-27",
+"until": "2026-12-28",
+"x": "BAQdYn91ZnNiYx8bBXo="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "3x Chest Treasure chance · next match (18% per chest for a bonus gold weapon)",
+"live": "2026-12-27",
+"until": "2026-12-28",
+"x": "BQ4dYmNlc2VsYx8bCgI="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2026-12-27",
+"until": "2026-12-28",
+"x": "HhYNYnh1ZhsVA2M="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2026-12-27",
+"until": "2026-12-28",
+"x": "BAQNYmRxZ3p5HAAYcw=="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "5x Chest Treasure chance · next match (30% per chest for a bonus gold weapon)",
+"live": "2026-12-28",
+"until": "2026-12-29",
+"x": "BQ4PYmR/YGJoaR8aAX4="
+},
+{
+"g": "XP Boosts",
+"r": "10x XP · next Battle Royale match",
+"live": "2026-12-28",
+"until": "2026-12-29",
+"x": "HhYRYnF4c2RqdHYAAQoO"
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2026-12-28",
+"until": "2026-12-29",
+"x": "HhYdYmRxZ3p5HAoacA=="
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Extra Loot · next match (+1 bonus item from every chest)",
+"live": "2026-12-28",
+"until": "2026-12-29",
+"x": "ChIRYnZifWYACAd4"
+},
+{
+"g": "Battle Bucks",
+"r": "1,200 Battle Bucks",
+"live": "2026-12-29",
+"until": "2026-12-30",
+"x": "BA0aYn5lfHcAAAoZ"
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "3x Chest Treasure chance · next match (18% per chest for a bonus gold weapon)",
+"live": "2026-12-29",
+"until": "2026-12-30",
+"x": "BQ4dYmBlYX4ABQRh"
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2026-12-29",
+"until": "2026-12-30",
+"x": "HhYNYnpxZHluHAcfYQ=="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2026-12-29",
+"until": "2026-12-30",
+"x": "BAQNYndzenkABgdh"
+},
+{
+"g": "Wraps",
+"r": "Volt Ripple Wrap (wrap)",
+"live": "2026-12-30",
+"until": "2026-12-31",
+"x": "ERQZYmFzfWZoHAQZYQ=="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "5x Chest Treasure chance · next match (30% per chest for a bonus gold weapon)",
+"live": "2026-12-30",
+"until": "2026-12-31",
+"x": "BQ4PYnppYnN/HAoVCw=="
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2026-12-30",
+"until": "2026-12-31",
+"x": "HhYdYmZ4Z3hpdGAAAQYF"
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Extra Loot · next match (+1 bonus item from every chest)",
+"live": "2026-12-30",
+"until": "2026-12-31",
+"x": "ChIRYmJ/ZXN/HAscZQ=="
+},
+{
+"g": "XP Boosts",
+"r": "10x XP · next Battle Royale match",
+"live": "2026-12-31",
+"until": "2027-01-01",
+"x": "HhYRYmF4c2RpHAAZYg=="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2026-12-31",
+"until": "2027-01-01",
+"x": "HhYNYnFic3hmHAcVBg=="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2026-12-31",
+"until": "2027-01-01",
+"x": "BAQNYmF7a3BsfX4ACwke"
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2026-12-31",
+"until": "2027-01-01",
+"x": "HhYdYnB8c2xoHAUVew=="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "5x Chest Treasure chance · next match (30% per chest for a bonus gold weapon)",
+"live": "2027-01-01",
+"until": "2027-01-02",
+"x": "BQ4PYmR/fmMAAgUe"
+},
+{
+"g": "Extra Loot & Combos",
+"r": "Extra Loot · next match (+1 bonus item from every chest)",
+"live": "2027-01-01",
+"until": "2027-01-02",
+"x": "ChIRYmZlYHViHQgUZg=="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2027-01-01",
+"until": "2027-01-02",
+"x": "HhYNYnpxZHhuHQYZZQ=="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2027-01-01",
+"until": "2027-01-02",
+"x": "BAQNYmR5YnJ/HQgYfA=="
+},
+{
+"g": "XP Boosts",
+"r": "10x XP · next Battle Royale match",
+"live": "2027-01-02",
+"until": "2027-01-03",
+"x": "HhYRYnB8c21oHQMYdg=="
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "5x Chest Treasure chance · next match (30% per chest for a bonus gold weapon)",
+"live": "2027-01-02",
+"until": "2027-01-03",
+"x": "BQ4PYn5lcXx0HQIaew=="
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2027-01-02",
+"until": "2027-01-03",
+"x": "HhYdYnZie3F5HQUacw=="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2027-01-02",
+"until": "2027-01-03",
+"x": "HhYNYnB/anJpHQkcaA=="
+},
+{
+"g": "XP Boosts",
+"r": "10x XP · next Battle Royale match",
+"live": "2027-01-03",
+"until": "2027-01-04",
+"x": "HhYRYmZlYHViHQAUfA=="
+},
+{
+"g": "Battle Bucks Boosts",
+"r": "Double Battle Bucks · next match bonus paid x2",
+"live": "2027-01-03",
+"until": "2027-01-04",
+"x": "BAQNYmJie2RgHQQcZA=="
+},
+{
+"g": "XP Boosts",
+"r": "3x XP · next Battle Royale match",
+"live": "2027-01-03",
+"until": "2027-01-04",
+"x": "HhYdYnB/fmMABgIf"
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2027-01-03",
+"until": "2027-01-04",
+"x": "HhYNYnZifWcACAFo"
+},
+{
+"g": "Chest Treasure Boosts",
+"r": "5x Chest Treasure chance · next match (30% per chest for a bonus gold weapon)",
+"live": "2027-01-04",
+"until": "2027-01-05",
+"x": "BQ4PYmFzfWdoHQkfYg=="
+},
+{
+"g": "XP Boosts",
+"r": "10x XP · next Battle Royale match",
+"live": "2027-01-04",
+"until": "2027-01-05",
+"x": "HhYRYmFkYHJsexwcBQ0="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2027-01-04",
+"until": "2027-01-05",
+"x": "HhYNYn1icH55HQAZeg=="
+},
+{
+"g": "XP Boosts",
+"r": "2x XP · next Battle Royale match",
+"live": "2027-01-04",
+"until": "2027-01-05",
+"x": "HhYNYnhxcXx9f2UABw0R"
+}
+],
+"updated": "2026-12-07T10:13:18+00:00"
+}

@@ -1,0 +1,79 @@
+[
+ {
+  "tag": "v19.56",
+  "name": "FortFlix.io v19.56",
+  "date": "2026-12-07T09:43:13Z",
+  "body": "FortFlix.io v19.56 - Planet bug fixes, alien invasions, alien camps + 100 boost codes\n\n- Planet crawlers and skitterlings now chase at a normal speed (a bit slower than your run) and can't get under or inside you. They attack at melee range in front of or beside you, so you can aim at them normally.\n- Ship security cameras: a big EXIT button (and the phone back button) always gets you out with your HUD and controls back. Every other ship panel closes with back too, including the gunsmith.\n- NEW: Alien dropship invasions on Planet Varuun. Every few minutes a HUD warning shows a Skarn dropship coming in. It hovers and drops 3-5 Skarn Raiders that shoot plasma from range. Wipe the squad for ore and coins.\n- NEW: Three Skarn Outposts (alien camps) with guards and a loot cache, plus new places on the minimap: Crashed Hauler KESTREL-9, Ruins of Oru, Glimmer Hollow and Outpost Pad Theta.\n- NEW: 100+ redeem codes with one-match boosts (10x / 3x / 2x XP, 5x chest treasure, double Battle Bucks, extra loot), Battle Bucks, vouchers and new wraps. Two secret codes unlock the Rainbow Raider set: the Rainbow Revenge pickaxe and the Rainbow Glider.\n\nDownloads: Android APK (install over v19.55, same signature), Windows zip (240 FPS, low graphics defaults), iOS/Web zip.\n",
+  "assets": {
+   "FortFlix-io-iOS-Web-v19.56.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.56/FortFlix-io-iOS-Web-v19.56.zip",
+   "FortFlix-io-v19.56.apk": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.56/FortFlix-io-v19.56.apk",
+   "FortFlix-io-Windows-v19.56.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.56/FortFlix-io-Windows-v19.56.zip"
+  }
+ },
+ {
+  "tag": "v19.55",
+  "name": "FortFlix.io v19.55",
+  "date": "2026-12-07T07:06:38Z",
+  "body": "FortFlix.io v19.55 - Starship, Raids, Gunsmith, Win Pass perks + ground-clip fix\n\n- Ground-clip fix (all modes): players and bots can no longer sink into the ground on stairs, ramps, edited builds or ship decks. Falling under the map is treated as a glitch and fixed on the spot. It never counts toward a ban, and bots are never banned for movement.\n- Arsenal starship: the station opens up behind Sector 7 with many rooms, each with a job (labs, medbay, engineering, hydroponics, armory gunsmith, holo aim trainer, comms daily missions, observation deck, investigation room, brig, cargo, security cameras). Keycards, tools and ship parts drop from 5v5 wins. Missions: Fuel the Ship, Reset Electric Power, Hyper Jump.\n- Planet Varuun (open world) in Arsenal.\n- Raid: 5 players vs Mawgrave, the Hollow Tide (3 phases), with ship parts + loot.\n- Gunsmith: 3D gun you turn by touch, attachments that change looks + stats, gun levels. Ability wraps (timed, capped vs players). Daily drop of a wrap + attachments.\n- Win Pass perks: each Battle Royale win unlocks a perk in the new PERKS tab, plus a wrap, vouchers or Battle Bucks.\n- Item Shop: Glow Skin of the Week, every Saturday for the whole day (New York time).\n- Arsenal party play fixes (friends join your Arsenal match).\n\nHow to install\nAndroid: download the .apk, open it, allow installs from this source, tap Install (updates over older versions and keeps your locker).\nWindows: download the Windows zip, Extract All, run \"Play FortFlix.io\" (if Windows SmartScreen appears: More info > Run anyway).\niPhone/iPad and browsers: download the iOS-Web zip and follow HOW TO INSTALL.txt inside.\n",
+  "assets": {
+   "FortFlix-io-iOS-Web-v19.55.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.55/FortFlix-io-iOS-Web-v19.55.zip",
+   "FortFlix-io-v19.55.apk": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.55/FortFlix-io-v19.55.apk",
+   "FortFlix-io-Windows-v19.55.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.55/FortFlix-io-Windows-v19.55.zip"
+  }
+ },
+ {
+  "tag": "v19.54",
+  "name": "FortFlix.io v19.54",
+  "date": "2026-12-07T04:52:08Z",
+  "body": "FortFlix.io v19.54 - Arsenal aim toggle\n\nIn Arsenal, tap AIM to lock it on. It stays aimed while you run, shoot, look or slide. Tap AIM again to unaim. Aim turns off if you die, respawn, swap to a knife, or the match ends.\n\nHow to install\nAndroid: download the .apk, open it, allow installs from this source, tap Install (updates over older versions and keeps your locker).\nWindows: download the Windows zip, Extract All, run \"Play FortFlix.io\" (if Windows SmartScreen appears: More info > Run anyway).\niPhone/iPad and browsers: download the iOS-Web zip and follow HOW TO INSTALL.txt inside.\n",
+  "assets": {
+   "FortFlix-io-iOS-Web-v19.54.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.54/FortFlix-io-iOS-Web-v19.54.zip",
+   "FortFlix-io-v19.54.apk": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.54/FortFlix-io-v19.54.apk",
+   "FortFlix-io-Windows-v19.54.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.54/FortFlix-io-Windows-v19.54.zip"
+  }
+ },
+ {
+  "tag": "v19.53",
+  "name": "FortFlix.io v19.53",
+  "date": "2026-12-07T03:51:03Z",
+  "body": "FortFlix.io v19.53 - Support Series 761 + Co-Owners\n\nNEW SUPPORT SERIES SKIN: 761 - black suit, a plain white mask and a tactical vest loaded with red shotgun shells. Edit style \"Hood Up\" (black hood, glowing mask lines). Comes with the Support Series 761 banner.\nItem Shop: the Support Series slot shows 8AM TUXXY until Mon Dec 7, 10:00 AM ET, then 761 takes his place. After that they swap every 3 days.\nDeveloper gifts: the developer can now gift single skins straight from the locker.\nCo-Owners: the developer can make friends Co-Owners (CO-OWNER badge, every skin while it is on).\n\nHow to install\nAndroid: download the .apk, open it, allow installs from this source, tap Install (updates over older versions and keeps your locker).\nWindows: download the Windows zip, Extract All, run \"Play FortFlix.io\" (if Windows SmartScreen appears: More info > Run anyway).\niPhone/iPad and browsers: download the iOS-Web zip and follow HOW TO INSTALL.txt inside.\n",
+  "assets": {
+   "FortFlix-io-iOS-Web-v19.53.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.53/FortFlix-io-iOS-Web-v19.53.zip",
+   "FortFlix-io-v19.53.apk": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.53/FortFlix-io-v19.53.apk",
+   "FortFlix-io-Windows-v19.53.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.53/FortFlix-io-Windows-v19.53.zip"
+  }
+ },
+ {
+  "tag": "v19.52",
+  "name": "FortFlix.io v19.52",
+  "date": "2026-12-07T00:01:19Z",
+  "body": "FortFlix.io v19.52 - Glow Sets + free Rainbow Raider\n\nNEW: Glow Sets - a matching outfit for every animated wrap. Each outfit glows and moves with the same pattern as its wrap (Item Shop > GLOW SETS, Locker > EQUIP WRAP).\nHeadliner: Crimson King - a crowned knight king in heavy armor with crimson fire pulsing through it (matches Crimson Vein).\nFREE GIFT: Rainbow Raider - a rainbow-glow Rebel Raider for every account. Open the game (or make a new account) by the end of Sunday, Dec 13 and it is yours forever.\nNew animated wraps: Vine Camo, Liquid Surge, Glitterstorm, Hexcore, Glitch Camo, Drakescale (apply to all weapons or per weapon; other players see them).\n\nHow to install\nAndroid: download the .apk, open it, allow installs from this source, tap Install (updates over older versions and keeps your locker).\nWindows: download the Windows zip, Extract All, run \"Play FortFlix.io\" (if Windows SmartScreen appears: More info > Run anyway).\niPhone/iPad and browsers: download the iOS-Web zip and follow HOW TO INSTALL.txt inside.\n",
+  "assets": {
+   "FortFlix-io-iOS-Web-v19.52.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.52/FortFlix-io-iOS-Web-v19.52.zip",
+   "FortFlix-io-v19.52.apk": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.52/FortFlix-io-v19.52.apk",
+   "FortFlix-io-Windows-v19.52.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.52/FortFlix-io-Windows-v19.52.zip"
+  }
+ },
+ {
+  "tag": "v19.51",
+  "name": "FortFlix.io v19.51",
+  "date": "2026-12-06T23:18:43Z",
+  "body": "FortFlix.io v19.51 - Lobby fix + Arsenal crouch & slide\n\nFIXED: Quests tab, CHANGE MODE and READY could stop working after buying the Raid or Legend Voucher quest pack (the XP Coins quest had no definition). Quests now load for every pack, one bad quest can never break the lobby, and READY starts matches in every mode.\nNEW: CROUCH and SLIDE in every Arsenal mode (5v5, Ranked, Co-op, Story, 1v1 Duel, Team Rumble, Watchtower). Mobile CROUCH and SLIDE buttons; C / Ctrl on PC. Sprint + crouch = momentum slide, you can shoot mid-slide. Other players see the pose and your hitbox is lower. Honors the \"Slide on Crouch\" setting.\nNEW: Arsenal HUD EDIT is in the pause menu, the Watchtower menu and Settings (CROUCH and SLIDE are editable).\n\nAndroid: download the .apk, open it, allow installs from this source, tap Install (updates over older versions and keeps your locker).\nWindows: download the Windows zip, Extract All, run FortFlix.io (if Windows SmartScreen appears: More info > Run anyway).\niPhone/iPad and browsers: download the iOS-Web zip, or play on the website.\n",
+  "assets": {
+   "FortFlix-io-iOS-Web-v19.51.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.51/FortFlix-io-iOS-Web-v19.51.zip",
+   "FortFlix-io-v19.51.apk": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.51/FortFlix-io-v19.51.apk",
+   "FortFlix-io-Windows-v19.51.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.51/FortFlix-io-Windows-v19.51.zip"
+  }
+ },
+ {
+  "tag": "v19.50",
+  "name": "FortFlix.io v19.50",
+  "date": "2026-12-06T21:51:07Z",
+  "body": "FortFlix.io v19.50 - Animated weapon wraps\n\nAndroid: download the .apk, open it, allow installs from this source, tap Install (updates over older versions and keeps your locker).\nWindows: download the Windows zip, Extract All, run FortFlix.io (if Windows SmartScreen appears: More info > Run anyway).\niPhone/iPad and browsers: download the iOS-Web zip, or play on the website.\n",
+  "assets": {
+   "FortFlix-io-iOS-Web-v19.50.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.50/FortFlix-io-iOS-Web-v19.50.zip",
+   "FortFlix-io-v19.50.apk": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.50/FortFlix-io-v19.50.apk",
+   "FortFlix-io-Windows-v19.50.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.50/FortFlix-io-Windows-v19.50.zip"
+  }
+ }
+]
