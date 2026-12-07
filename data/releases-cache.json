@@ -1,5 +1,16 @@
 [
  {
+  "tag": "v19.57",
+  "name": "FortFlix.io v19.57",
+  "date": "2026-12-07T10:18:14Z",
+  "body": "FortFlix.io v19.57 - Daily code drops + RECLAIM DAY\n\n- Codes now drop on set days (New York time), about 4 a day, with something good every day.\n- Each code works on its drop day. If you miss it, you get one extra RECLAIM DAY to claim it. After that it says Expired. Codes that haven't dropped yet say \"Not live yet\". Each code still works once per account.\n- The redeem screen shows how many new codes dropped today and how many are on their reclaim day.\n- Everything from v19.56 is included (planet bug fixes, camera EXIT, alien invasions and camps).\n\nDownloads: Android APK (install over v19.56, same signature), Windows zip (240 FPS, low graphics defaults), iOS/Web zip.\n",
+  "assets": {
+   "FortFlix-io-iOS-Web-v19.57.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.57/FortFlix-io-iOS-Web-v19.57.zip",
+   "FortFlix-io-v19.57.apk": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.57/FortFlix-io-v19.57.apk",
+   "FortFlix-io-Windows-v19.57.zip": "https://github.com/Fortflixofficial/fortflix-io-downloads/releases/download/v19.57/FortFlix-io-Windows-v19.57.zip"
+  }
+ },
+ {
   "tag": "v19.56",
   "name": "FortFlix.io v19.56",
   "date": "2026-12-07T09:43:13Z",
